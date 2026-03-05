@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Task Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>📘 Student Task Tracker</h1>
+  </header>
+
+  <section class="task-section">
+    <div class="task-form">
+      <input type="text" id="taskInput" placeholder="Enter a new task..." />
+      <button id="addTaskBtn">Add Task</button>
+    </div>
+
+    <div class="filter">
+      <label for="filter">Filter:</label>
+      <select id="filter">
+        <option value="all">All</option>
+        <option value="completed">Completed</option>
+        <option value="pending">Pending</option>
+      </select>
+    </div>
+
+    <div id="taskList" class="task-list"></div>
+  </section>
+
+  <footer>
+    <p>Built by Abdibasit💡</p>
+
+   
+    
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
